@@ -1,5 +1,5 @@
 # タイトル画面
-![](wiki/images/ui/title.jpg)
+![](images/ui/title.jpg)
 # プロローグ
 
 # ステージ
