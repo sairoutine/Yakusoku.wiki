@@ -19,3 +19,4 @@
 ![](images/ui/prologue.png)  
 プロローグと同じ感じで。
 # エンディング
+![](images/ui/ending.png)  
