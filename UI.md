@@ -6,9 +6,9 @@
 
 実はスタートくらいしか選ぶものがないのでは
 # プロローグ
-![](images/ui/prologue.png)
-東方本家にはない要素。
-多分、背景画像は作らなくて、黒単色背景に白地みたいな感じになりそう。
+![](images/ui/prologue.png)  
+東方本家にはない要素。  
+多分、背景画像は作らなくて、黒単色背景に白地みたいな感じになりそう。  
 # ステージ
 ![](images/ui/stage.jpg)
 # 会話シーン
@@ -16,6 +16,6 @@
 # スペルカード
 ![](images/ui/spellcard.jpg)
 # エピローグ
-![](images/ui/prologue.png)
+![](images/ui/prologue.png)  
 プロローグと同じ感じで。
 # エンディング
