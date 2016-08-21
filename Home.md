@@ -1,1 +1,1 @@
-Welcome to the TouhouRyuryusei wiki!
+google docs の方に随時移行中〜
